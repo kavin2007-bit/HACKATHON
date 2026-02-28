@@ -1,0 +1,20 @@
+
+======================================================================
+ADAPTIVE EDUCATION AI - CONFIGURATION
+======================================================================
+[OK] Primary Model: gpt-4o
+[OK] Secondary Model: gpt-4o-mini
+[OK] Fallback Support: ENABLED
+[OK] OpenAI API: CONFIGURED
+[OK] Anthropic API: OPTIONAL
+[OK] Gemini API: CONFIGURED
+[OK] AI Provider: ollama
+[OK] Ollama Endpoint: http://127.0.0.1:11434 (model: llama3.1:8b)
+[OK] Server: localhost:8000
+[OK] Debug Mode: ON
+======================================================================
+
+INFO:     127.0.0.1:52120 - "GET /health HTTP/1.1" 200 OK
+INFO:     ::1:61868 - "POST /education/concept-coach HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54972 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56992 - "POST /chat?prompt=hello HTTP/1.1" 500 Internal Server Error

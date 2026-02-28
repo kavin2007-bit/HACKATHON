@@ -1,0 +1,16 @@
+
+======================================================================
+ADAPTIVE EDUCATION AI - CONFIGURATION
+======================================================================
+[OK] Primary Model: gpt-4o
+[OK] Secondary Model: gpt-4o-mini
+[OK] Fallback Support: ENABLED
+[OK] OpenAI API: CONFIGURED
+[OK] Anthropic API: OPTIONAL
+[OK] Server: localhost:8000
+[OK] Debug Mode: ON
+======================================================================
+
+INFO:     127.0.0.1:50834 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50842 - "POST /chat/ask HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:50846 - "POST /ask HTTP/1.1" 429 Too Many Requests

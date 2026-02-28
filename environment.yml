@@ -1,0 +1,31 @@
+name: adaptive-edu-ai
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - fastapi
+  - uvicorn
+  - pydantic
+  - numpy
+  - pandas
+  - scikit-learn
+  - faiss-cpu
+  - sentence-transformers
+  - requests
+  - python-dotenv
+  - pyyaml
+  - sqlalchemy
+  - tqdm
+  - pip:
+    - aiohttp
+    - pytest
+    - black
+    - mypy
+
+# Note: This environment provides core native packages. After creating and
+# activating the environment run the pip-based requirements installer to
+# install the exact pinned packages in `requirements_fixed.txt`:
+#
+#   pip install -r requirements_fixed.txt

@@ -1,0 +1,7 @@
+game_type,level,question,option_a,option_b,option_c,option_d,correct_answer
+logic,1,What is 5 + 3 ?,6,7,8,9,8
+logic,2,What is 10 / 2 ?,2,5,10,20,5
+logic,3,What is 4 * 6 ?,12,18,24,30,24
+skill,1,Which language is best for AI?,Java,Python,C,HTML,Python
+skill,2,Which topic helps in AI models?,Math,Dancing,Cooking,Driving,Math
+skill,3,Which framework is used for deep learning?,TensorFlow,Bootstrap,JQuery,Figma,TensorFlow
